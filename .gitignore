@@ -1,0 +1,5 @@
+# Ignore unneccesary files
+*.txt
+Submitted_Folders/
+.vscode/
+
